@@ -1107,197 +1107,197 @@ os = "windows"
     url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.9+0/LLD_unified.v0.1.9.x86_64-w64-mingw32-cxx11-llvm_version+22.tar.gz"
 [[LLD_unified]]
 arch = "aarch64"
-git-tree-sha1 = "c50d68575c0b9fbeab8aad032e2f9606b00cddae"
+git-tree-sha1 = "fd204d38ea27432d93e6b4f56bc3cccb7aa9601b"
 llvm_version = "23"
 os = "macos"
 
     [[LLD_unified.download]]
-    sha256 = "12c192ed6d46218d682ee607e90a641e7ffb0d4af8b11f1fdd34ead2d74f2999"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.aarch64-apple-darwin-llvm_version+23.tar.gz"
+    sha256 = "33d393d3ac2c8f37a1f4c75da9e3d6efb205d60576865e452202277bcaec4bc0"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.aarch64-apple-darwin-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "27db3ec1ed086c5c08c2aeceba1c09c17d06f8e1"
+git-tree-sha1 = "c49997599b0f9e059dd9d4e97d90abc68842a75e"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "1f4e5d1b2c604259c9e0e069347663a07988050a1b03a39399246fb068138334"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.aarch64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "a87e92a64993c55b0a0e034a1df66acf82c2eeb716f6423772a19853826e54b4"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.aarch64-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c2f5ebb27e8f0b4df2727e86a239e58a031b73b6"
+git-tree-sha1 = "9bb5e658ced32756345c5f49eb3f40fcbba40291"
 libc = "musl"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "f8b2182dfcf2b4b13d648af7ac1a89a62a6f91f4ea2d6391607c9886b07a64c3"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.aarch64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    sha256 = "56d0d7f0afddde3930feb2da1f724dbc83aabd6d32f5a335bf6db4c5fcf601fc"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.aarch64-linux-musl-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "aarch64"
-git-tree-sha1 = "53b37d5598bd925ce23a6a46d3873b0e5ea34f0b"
+git-tree-sha1 = "bb89ca71928d21278cef530584d7c00d0f2ee884"
 llvm_version = "23"
 os = "freebsd"
 
     [[LLD_unified.download]]
-    sha256 = "0502fc38da230a07229a806203414c68209c5eaa2456da5d8b768cac83646587"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.aarch64-unknown-freebsd-llvm_version+23.tar.gz"
+    sha256 = "5ba64ac8eb729d51e7a6dc04d348d73b9533b7f9203065f5878ecb3bc9b57efe"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.aarch64-unknown-freebsd-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6250a5af94f42fb70b5039976cd7f88722811933"
+git-tree-sha1 = "dba1d5f9f331dc0d5655d52777d930c4ca8ef308"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "abcfe4f0d1c40415454a0299e8249bfa4015818af775ac90442a69c9d69896ac"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.armv6l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "eea257d7966219e4f7ae7701db9e973a76b3703683963a4a0b51785c2b163497"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.armv6l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1fe3061e82144cb8d748266ca9f931e8de408465"
+git-tree-sha1 = "9bc5d9928a77f9072ff422d7dc745b859d8007c3"
 libc = "musl"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "e2231f68430fc73b804644419cf5236ec310ac62acfaf2836cb6c06184c31cbf"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.armv6l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "9a56dfbf43c1c8ff4c686819f6e6b4bbe2499209cb1bf3a388641d41d81a281c"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.armv6l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5cdf8b63f57fcaeb2f7b2121a9176fec619af1b8"
+git-tree-sha1 = "a5378235ba7908ec3b84785cb5f13a3dec9e88c9"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "2d40be57234c43c25bebf4cea3f6d1b27c30595b01217f41a32856c98ace5320"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.armv7l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "9410a1411adf5a7b189f9b15cd9e590c6c6d6b69a367d65e129c4b203e528ecc"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.armv7l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7550087081935e28868842e73e536bd7dc62e838"
+git-tree-sha1 = "7c490851141d15d563391c1fba19a91a8db68f0b"
 libc = "musl"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "848d53571140193273105ff8b7242d1a8e1c4178487ecdae70048b42c7269a99"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.armv7l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "0e7d8488df87936fa942fec8c95127404752752668509709d043aaaceb0b09a1"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.armv7l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8d1935428822264d1f9d75e467d0bf03014c2b98"
+git-tree-sha1 = "51f370f67a1f780ce0c7479baff2c4155b2f8435"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "181ec31fedb2a97fc0c2650adbfb569b8cb44b374daa10a743865382ca86c176"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.i686-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "3791593dc2b46ef4a8abdffaa6e22c629f3a8fdc6cd14ec0a960bc2579ac412f"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.i686-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2b9bfb7674354ad2a68b8d23ca48060b66ecaeba"
+git-tree-sha1 = "7a2530a9700c92235a24da1fc8abba64972c094b"
 llvm_version = "23"
 os = "windows"
 
     [[LLD_unified.download]]
-    sha256 = "9e2c5800e8c7cbd23f70ef62fe39b17d097624653627bdf9a6a37594579dc1fb"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.i686-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    sha256 = "1e756f95d7ce363e69e1d02984ccd04e541852e63189c9ccb18e7b6372652023"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.i686-w64-mingw32-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "177be2b34387da9db50757353783605648d49792"
+git-tree-sha1 = "857bb3db10fdb8e33d0bf9cba3ccff3a74306c3e"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "42b78139ecbf5dead49e0c1ad2450cf98efbc495cc60e21530c27bbdd7d36419"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.powerpc64le-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "ac4aa4bb2a1b69203ab84c6edc382f4001fc26bfddf022cbb64286a2001b951b"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.powerpc64le-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0f42c866c32ef802c5248a0ad6dbe641ea6c9b91"
+git-tree-sha1 = "a82c1d5f3f4301e98660193a17696b45b0c90422"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "962b3ad891243c6e39d2a3c863c12c29c718a6ec6300cfa459fe4ee6adcfe2e5"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.riscv64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "07270c1b56394b86ddd011bc84dd3e7aa4c6ae70f25030d0c6880d7efb62348a"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.riscv64-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
-git-tree-sha1 = "ff77a51efc6e5d8390268db7e639c48f08760990"
+git-tree-sha1 = "2c5b6e383f4a85f3de3bbe5b1c0ec8028bf4736f"
 llvm_version = "23"
 os = "macos"
 
     [[LLD_unified.download]]
-    sha256 = "3a7f4fdcf619b3f8cf3812a3d0d3191f8007864543faea75583a9e9632aecbaa"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-apple-darwin-llvm_version+23.tar.gz"
+    sha256 = "80ad57bbe9cb8295d374e7671b2574f066bc8e361b43e08867ffb370923eb4a4"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-apple-darwin-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a1b19c73b83bbf2848172259fb675daac546f543"
+git-tree-sha1 = "62ebf2ddf337b071671ef5f8c3f7ad94d0b47ace"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "fd935bf001d617c225d6f7dc5b2b1146285e9ba72a287f087ae195f5faf76ff6"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "0cee025b1f31cb5575289770313557e4f09732e74af1691782a0d9548989a636"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a1b19c73b83bbf2848172259fb675daac546f543"
+git-tree-sha1 = "62ebf2ddf337b071671ef5f8c3f7ad94d0b47ace"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 sanitize = "memory"
 
     [[LLD_unified.download]]
-    sha256 = "fd935bf001d617c225d6f7dc5b2b1146285e9ba72a287f087ae195f5faf76ff6"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.tar.gz"
+    sha256 = "0cee025b1f31cb5575289770313557e4f09732e74af1691782a0d9548989a636"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d8fd205823150a075b57363297ddd57e707c9462"
+git-tree-sha1 = "2423105ef73e6956002fd94e769fa046fd741553"
 libc = "musl"
 llvm_version = "23"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "9429aae01896eb052a7197217ce9bc79af2d49dc18a02fbcaac10694aaca8aa8"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    sha256 = "548c19292febfa216aa6f95060927405bd29c94a2c510423ec39a0485bb74f78"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-linux-musl-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
-git-tree-sha1 = "bea0a13ddc50cf2299fee9fd93d4562b62c816ec"
+git-tree-sha1 = "183b5a2632154942972a240e26881eefdadb021e"
 llvm_version = "23"
 os = "freebsd"
 
     [[LLD_unified.download]]
-    sha256 = "677ac8186819523727d6a7e04ecde1abee95140e9d4741dd4dccf7e58b5cd082"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-unknown-freebsd-llvm_version+23.tar.gz"
+    sha256 = "2e598ef6fdcad8544d1ba2202fce30af3f9d2e2827f47254153a2b0e1dbc4434"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-unknown-freebsd-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3d130022de08011ab3ad4dbb69eecea6c3d5036a"
+git-tree-sha1 = "7f6134f21b646b11ccef41742bc6e966a6e4f46a"
 llvm_version = "23"
 os = "windows"
 
     [[LLD_unified.download]]
-    sha256 = "c8b30989e4a491e56cd56725bb12638b3c47c0dea6ebca5197a1491c4be32da1"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    sha256 = "7429e3155e050ce09f4d74268e2d133bef08b324f9ff078269733abf4848a9f0"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-w64-mingw32-cxx11-llvm_version+23.tar.gz"
 [[LLD_unified]]
 arch = "aarch64"
 git-tree-sha1 = "64b011c81a97d7b5ed0164f2ed67e29a7d8b90d9"
@@ -2407,194 +2407,194 @@ os = "windows"
     url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.9+0/LLD_unified.v0.1.9.x86_64-w64-mingw32-cxx11-llvm_version+22.asserts.tar.gz"
 [[LLD_unified]]
 arch = "aarch64"
-git-tree-sha1 = "e15ea12daf006c4cee7e808fb497a27a8b9e38f1"
+git-tree-sha1 = "95150951a944d79ac33635c9a0b65fe4629cad19"
 llvm_version = "23.asserts"
 os = "macos"
 
     [[LLD_unified.download]]
-    sha256 = "c5ce8015feea2f3f256a3cd12ceb2a797e9e5cbf4efc4ebaf6b160baed33c163"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.aarch64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    sha256 = "468ea1c09341ed53b7bbb5610eead92866c6ee239bf98a7d707dbe22a9f6ef4a"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.aarch64-apple-darwin-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2a85f11e4ec4de01e37b7b17b7cd64416595eeb8"
+git-tree-sha1 = "0d23bc131ce14597cd26ac6f5dbcefeb7a6d241b"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "dc991ee1d54ef4988f18f46fd6eb613915b8d9841f2627b44c49010099978485"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.aarch64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "da0b80d15e093777648ac2a2c6d95fed13acc93972d2ab3329146d852e7f2935"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.aarch64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "dbe9b77ca6b436bd15dc5041757142aeb311fda9"
+git-tree-sha1 = "ffac595465d9de813b83fd6f667aa8a7db2e8d13"
 libc = "musl"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "45ca5f13ce697d8c04d804d39891a5daf6465e5fbed6a3674908b8a49aaee0ec"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.aarch64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "04bf6ca58d6ee95c7c2cbe205874e8db09aec098ac1c231ff286491ba0098f43"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.aarch64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "aarch64"
-git-tree-sha1 = "af97f9040d5751d5afc11ad7914b55e4639af0ed"
+git-tree-sha1 = "fd6939a46cbe9b5c4ce966bfb217801241b759d7"
 llvm_version = "23.asserts"
 os = "freebsd"
 
     [[LLD_unified.download]]
-    sha256 = "e85fc50f786fbf10af1005fe9c3168fc117515f87ec7ebdfb691739cbd45e7ec"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.aarch64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    sha256 = "9be05fe145086d01493165d68c8feb6bf904044ce4e00ee946d9ddbfd07f98fe"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.aarch64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "aabc039f29403eacffec467321347252fc7d63fa"
+git-tree-sha1 = "580ea8f1f52498fb3cb4ffb93c1dfc5344f98fe6"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "d57c33503034c0bb96a3ab7b92bceef9c38d255140ac0dc4c117b4ef35023d5c"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.armv6l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "7f171bf8b38cd65e4f9cc1a7c8ad3ddfe8fb3c66f36e5d524de15407034b9051"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.armv6l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0025fa50b97c9d6982b8f53d4d31dce71a303a27"
+git-tree-sha1 = "5624cb6c21cf9ff31330a6d13c5fe5abf074ba02"
 libc = "musl"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "30731f01599c580199d42cde949a328fa4f52d6be0e28c5b3773ee645cf9c864"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.armv6l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "b0185b7298d9687c78ba160701c815978fdceecb25d9bf591e84fd6da0db1acf"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.armv6l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b4b81b58509404b29f12543c4ecda5feffdebd30"
+git-tree-sha1 = "536fe677a1f3950d88ca86975905b7284a3048d5"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "2c2be1c4789992e58f6b596f17dbb4bd411532154962b827bff12d952cb89fb4"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.armv7l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "96168d411ba4412bad1f5545136f8dfe11353e65f65ef333aa78d75eadd7d81a"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.armv7l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6a54ae5fe15004c815e1da682ce74aeabb7f7648"
+git-tree-sha1 = "2f4e04d2ef3f1358b537f1991885360ac391f011"
 libc = "musl"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "8c299b2673553aabe2dea74906ac7382d287a691ce3663f4d767c18d0e948e84"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.armv7l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "80f906045cadd67cb57d3538633a28c55fd31537568467126d6e43916de9c105"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.armv7l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ecde9910d3f2fc9874e23797ba0eb7ca0760e7bf"
+git-tree-sha1 = "8abafeab853dc19d80e1a3f55de45f55118d3e20"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "4d64c77684f6fcfbc9e16dd0b53d7fd83e0525da1ea16ef2adf5e0884d5be30e"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.i686-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "10750b80ff108d4ff08857aa3cc1e93ee080be8900e5d0de90b25e3c48eea616"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.i686-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8bae9e8743a2b21b122169851ffb7ee0210755db"
+git-tree-sha1 = "ed50951c8c3aa273341b326b5058c23722d47cc4"
 llvm_version = "23.asserts"
 os = "windows"
 
     [[LLD_unified.download]]
-    sha256 = "5fcc789ea832a1dfbffb324e41184e5cc2effe22de7e1c6b25aa16e4c9f8c149"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.i686-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "5c99eb7f3b48a9cdaa5cf9839148225c1fc05602c885ce6b01b88cebd9e78cee"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.i686-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e1e6013916dccf0d5e8b79c63d2a3ff064e36620"
+git-tree-sha1 = "b82e5cd22952cdd64bfdb360af86d6f5d281a3c6"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "0df2c4550998447901941c49a19d9c75df6b288c39470f2cc5cf241baaa02e55"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.powerpc64le-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "cc6833eeec7443395d542611c2edaf7d03536b7cb1dbf9a00420b3a209765003"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.powerpc64le-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4d37ec9379c112204ee9f8d2691e2842131ff1ec"
+git-tree-sha1 = "d80ed4b2cb7f7ba4308c8561d919ab5421e09f34"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "509f75f05d357eabb1bacfd72ce58e02d28255cfe3a9b442f7732635bed14d09"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.riscv64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "c134284ff170cd7e190923e6e25dadfa75dd4d3f7094e10e85ff5d5f5cffce77"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.riscv64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
-git-tree-sha1 = "e6e0e614fc18127d5b507a8851b61e758c495cbc"
+git-tree-sha1 = "15e337042399bc3d200aa261d4445649e86eb1e3"
 llvm_version = "23.asserts"
 os = "macos"
 
     [[LLD_unified.download]]
-    sha256 = "bb22dcb3109d17daaee117de737ba0f683d532be56a50bb4dfa84e5645b78987"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    sha256 = "fb6f2761f083617192f2e748b0018bee1170ea6d94dad7775c2a505ed762931c"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-apple-darwin-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "005adb54717d9569e52c0a5da600147d598d80d2"
+git-tree-sha1 = "cec940e3f56ec8485c1bc01b9a5b7d41cd198e48"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "a5c911e58c3e55d2a9df0295bdb61b460b5ca5db901bdba481fc95b91a710ce2"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "a229e8dd4b36112a3e3c73f0bd48e6f304f7d4d60b336f88ee5ff2102b4c2386"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "005adb54717d9569e52c0a5da600147d598d80d2"
+git-tree-sha1 = "cec940e3f56ec8485c1bc01b9a5b7d41cd198e48"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 sanitize = "memory"
 
     [[LLD_unified.download]]
-    sha256 = "a5c911e58c3e55d2a9df0295bdb61b460b5ca5db901bdba481fc95b91a710ce2"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.asserts.tar.gz"
+    sha256 = "a229e8dd4b36112a3e3c73f0bd48e6f304f7d4d60b336f88ee5ff2102b4c2386"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d7ca6e24b75d416701a1eb45f2f013393d40c511"
+git-tree-sha1 = "6373a42fd1313b871025180f62f12eab88c2a3cf"
 libc = "musl"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD_unified.download]]
-    sha256 = "4494552eb77f57913bb96e59523086a736a4e76eca39910a95bfd43e5aa8984b"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "5ba7711a218a4ca01dd766f837cc8ab25d24184298630188bc534b33b3bb6e41"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
-git-tree-sha1 = "500917de5919c72ce1c8d1c42df4be2de6b3d61b"
+git-tree-sha1 = "e4204b5d5d66e5c1a305f8894def29f7a3c218c6"
 llvm_version = "23.asserts"
 os = "freebsd"
 
     [[LLD_unified.download]]
-    sha256 = "3b9bd59dbfd08d7e48427d03b7fab6c309f930ddfeb0c45ec5158d083ed7aa8f"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    sha256 = "c89abc01944dca1627cb9819ee4848fe9e9adaa77485175f31d356739711e97a"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
 [[LLD_unified]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "81590294de7e35e6483caff44c8cd32a8d4691ad"
+git-tree-sha1 = "bf8b122958aa5fc6711e90799e52da3b62ad9d47"
 llvm_version = "23.asserts"
 os = "windows"
 
     [[LLD_unified.download]]
-    sha256 = "ed593a02b4d2a9a22f601e90981ed2445f27d1353d0bdeff79de55ade10fe965"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.12+0/LLD_unified.v0.1.12.x86_64-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "927b77990101691241ca8684ab6d889427cd4a5a975647bfed7080cb17abc13c"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_unified_jll.jl/releases/download/LLD_unified-v0.1.13+0/LLD_unified.v0.1.13.x86_64-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
